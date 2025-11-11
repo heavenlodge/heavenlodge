@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Heaven Dormitory Lodge - Kadapa</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Heaven Dormitory Lodge - Affordable comfortable stays in Kadapa. AC rooms, non-AC rooms, beds, freshup services. Contact: 9885024925" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div>
+        <h1>Heaven Dormitory Lodge</h1>
+        <div class="tag">Stay Comfort, Stay Peaceful</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#rooms">Rooms</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero card" aria-label="hero">
+      <div class="intro">
+        <span class="badge">Open 24 Hours • Near Raja Theatre, Kadapa</span>
+        <h2>Clean • Comfortable • Affordable</h2>
+        <p>Welcome to Heaven Dormitory Lodge. We offer AC rooms, non-AC rooms and beds with hygienic washrooms and hot water. Perfect for travellers and students.</p>
+
+        <div class="rooms" id="rooms">
+          <div class="room card">
+            <h3>AC Room</h3>
+            <p>Private AC room</p>
+            <strong>₹800 / day</strong>
+          </div>
+          <div class="room card">
+            <h3>Non-AC Room</h3>
+            <p>Private non-AC room with clean facilities.</p>
+            <strong>₹500 / day</strong>
+          </div>
+          <div class="room card">
+            <h3>AC Bed</h3>
+            <p>Shared dormitory bed (AC).</p>
+            <strong>₹250 / day</strong>
+          </div>
+          <div class="room card">
+            <h3>Non-AC Bed</h3>
+            <p>Shared dormitory bed (non-AC).</p>
+            <strong>₹150 / day</strong>
+          </div>
+        </div>
+
+      </div>
+
+      <aside class="card" style="height:100%;">
+        <h3>Book / Contact</h3>
+        <p><strong>Phone:</strong> <a href="tel:+919885024925">+91 98850 24925</a></p>
+        <p><strong>Address:</strong><br/>4/507-1, Old Bus Stand, Beside Raja Theatre, Kadapa, Andhra Pradesh 516001</p>
+
+        <div style="margin-top:8px;">
+          <button class="btn" onclick="window.location.href='https://wa.me/919885024925'">Chat on WhatsApp</button>
+        </div>
+
+        <hr style="margin:12px 0"/>
+
+        <h4>Quick Booking</h4>
+        <form id="bookingForm" onsubmit="return sendWhatsApp();">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" required />
+          </div>
+          <div class="form-row">
+            <label for="phone">Phone</label>
+            <input id="phone" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Request (room/bed/date)</label>
+            <textarea id="message" rows="3" placeholder="e.g., 1 AC Room for 2 adults, 24-12-2025"></textarea>
+          </div>
+          <button class="btn" type="submit">Send via WhatsApp</button>
+        </form>
+      </aside>
+    </section>
+
+    <section class="card" id="gallery">
+      <h3>Gallery</h3>
+      <div class="gallery">
+        <img src="images/photo1.png" alt="Heaven Lodge photo" />
+        <img src="images/photo2.png" alt="Heaven Lodge photo" />
+        <img src="images/photo3.png" alt="Heaven Lodge photo" />
+        <img src="images/photo4.png" alt="Heaven Lodge photo" />
+        <img src="images/photo5.png" alt="Heaven Lodge photo" />
+
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <h3>Facilities & Freshup</h3>
+      <p>Freshup service available: ₹100 / 1 hour. Hot water, clean toilets, and daily housekeeping.</p>
+
+      <div class="contact-grid">
+        <div>
+          <h4>Location</h4>
+          <p>Heaven lodge, Old Bus Stand, near Raja theatre, Kadapa, Andhra Pradesh 516001</p>
+          <iframe
+            width="100%"
+            height="250"
+            frameborder="0"
+            style="border:0;border-radius:8px"
+            src="https://www.google.com/maps?q=Heaven%20Dormitory%20Lodge%20Kadapa&output=embed"
+            allowfullscreen="">
+          </iframe>
+        </div>
+
+        <div>
+          <h4>Contact & Policies</h4>
+          <p><strong>Phone:</strong> <a href="tel:+919885024925">+91 98850 24925</a></p>
+          <p><strong>Check-in / Check-out:</strong> 24 Hours</p>
+          <p><strong>Cancellation & Rules:</strong> Please call or message to confirm booking policies.</p>
+
+          <h4 style="margin-top:10px">Share</h4>
+          <p>
+            <a href="https://wa.me/919885024925?text=Hello%20Heaven%20Lodge%2C%20I%20want%20to%20book%20a%20room">Message on WhatsApp</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      © 2025 Heaven Dormitory Lodge • 4/507-1, Old Bus Stand, Kadapa • Phone: +91 98850 24925
+    </footer>
+  </main>
+
+<script>
+function sendWhatsApp(){
+  var name = encodeURIComponent(document.getElementById('name').value || '');
+  var phone = encodeURIComponent(document.getElementById('phone').value || '');
+  var msg = encodeURIComponent(document.getElementById('message').value || '');
+  var text = 'Booking%20Request%20from%20Website%0AName:%20' + name + '%0APhone:%20' + phone + '%0ARequest:%20' + msg;
+  var wa = 'https://wa.me/919885024925?text=' + text;
+  window.open(wa, '_blank');
+  return false;
+}
+</script>
+
+</body>
+</html>

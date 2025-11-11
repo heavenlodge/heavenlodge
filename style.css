@@ -1,0 +1,49 @@
+/* Blue & White theme - Heaven Dormitory Lodge */
+:root{
+  --primary:#0b61a4;
+  --accent:#0f74c6;
+  --bg:#ffffff;
+  --muted:#f3f7fb;
+  --card:#ffffff;
+  --text:#0b2b40;
+}
+*{box-sizing:border-box}
+body{
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;background:var(--muted);color:var(--text);-webkit-font-smoothing:antialiased;
+}
+header{
+  background:linear-gradient(90deg,var(--primary),var(--accent));
+  color:white;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;
+  position:sticky;top:0;z-index:1000;
+}
+.brand{display:flex;gap:12px;align-items:center}
+.brand h1{margin:0;font-size:1.25rem;letter-spacing:0.5px}
+.tag{font-size:0.85rem;opacity:0.95}
+nav a{color:white;text-decoration:none;margin-left:14px;font-weight:600}
+.container{max-width:1100px;margin:26px auto;padding:0 18px}
+.hero{
+  background:linear-gradient(0deg, rgba(11,97,164,0.06), rgba(15,116,198,0.04)), url('images/photo1.png');
+  background-size:cover;background-position:center;border-radius:10px;padding:34px;color:var(--text);
+  display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:center;
+}
+.hero .intro h2{margin:0 0 8px 0}
+.badge{background:rgba(255,255,255,0.95);padding:8px 12px;border-radius:8px;display:inline-block;font-weight:700}
+.card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 20px rgba(8,30,50,0.06)}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.room{padding:14px;border-radius:8px;border:1px solid #e6f0fb}
+.room h3{margin:0 0 6px 0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-top:12px}
+.gallery img{width:100%;height:150px;object-fit:cover;border-radius:8px;border:4px solid white;box-shadow:0 4px 18px rgba(3,10,25,0.06)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.form-row{display:flex;flex-direction:column;margin-bottom:10px}
+label{font-size:0.9rem;margin-bottom:6px}
+input,textarea,select{padding:10px;border-radius:8px;border:1px solid #d8e9fb;font-size:0.95rem}
+.btn{background:var(--primary);color:white;padding:10px 14px;border:none;border-radius:8px;font-weight:700;cursor:pointer}
+.footer{margin-top:22px;text-align:center;padding:18px 6px;color:#27445a;font-size:0.95rem}
+
+/* Responsive */
+@media (max-width:880px){
+  .hero{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
